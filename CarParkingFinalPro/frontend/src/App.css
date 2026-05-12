@@ -1,0 +1,10 @@
+.app {
+  display: flex;
+  height: 100vh;
+  background: #f5f7fa;
+}
+
+.content {
+  flex: 1;
+  overflow-y: auto;
+}

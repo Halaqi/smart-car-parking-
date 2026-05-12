@@ -1,0 +1,106 @@
+.cars-container {
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+.card-section {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 45%;
+  min-width: 300px;
+}
+
+.card-title {
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.action-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+}
+
+.action-btn.save {
+  background-color: #28a745;
+}
+
+.action-btn.update {
+  background-color: #007bff;
+}
+
+.action-btn.delete {
+  background-color: #dc3545;
+}
+
+.action-btn.show {
+  background-color: #6c757d;
+}
+
+.action-btn.search {
+  background-color: #17a2b8;
+  margin-top: 8px;
+}
+
+/* ===== Tables ===== */
+.cars-table, .result-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.cars-table th, .cars-table td,
+.result-table th, .result-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.cars-table th, .result-table th {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+
+.cars-table tr:nth-child(even),
+.result-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.cars-table tr:hover,
+.result-table tr:hover {
+  background-color: #e9ecef;
+}

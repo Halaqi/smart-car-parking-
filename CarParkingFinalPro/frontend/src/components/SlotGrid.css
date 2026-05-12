@@ -1,0 +1,25 @@
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+  width: 50%;
+}
+
+.slot {
+  height: 80px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #fff;
+}
+
+.slot.free {
+  background: #4CAF50;
+}
+
+.slot.occupied {
+  background: #E74C3C;
+}

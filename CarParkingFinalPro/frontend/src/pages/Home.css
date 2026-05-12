@@ -1,0 +1,150 @@
+.home-container {
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.camera-section {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.camera-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 45%;
+  text-align: center;
+}
+.video-box {
+  background: #f0f0f0;
+  border-radius: 10px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-feed {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.video-placeholder {
+  color: #999;
+}
+
+.info-section {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.info-label {
+  margin: 5px 0;
+}
+
+.toggle-btn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+}
+
+.toggle-btn.open {
+  background-color: #007bff;
+}
+
+.toggle-btn.close {
+  background-color: #dc3545;
+}
+
+/* ===== Slots ===== */
+/* .slots-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.slot-card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 15px;
+  font-weight: bold;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.slot-status {
+  margin-top: 6px;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.slot-status.free {
+  background-color: #28a745;
+  color: white;
+}
+
+.slot-status.busy {
+  background-color: #dc3545;
+  color: white;
+} */
+
+.slots-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.slot-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.slot-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.slot-status {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.slot-status.free {
+  background-color: #28a745;
+  color: white;
+}
+
+.slot-status.busy {
+  background-color: #dc3545;
+  color: white;
+}
